@@ -1,4 +1,4 @@
-import Reaimport React from "react";
+import React from "react";
 import Image from "next/image";
 import { MessageCircle, MapPin, CheckCircle, Package, Map, ArrowRight, Store, Truck, ChevronDown, Award } from "lucide-react";
 
@@ -13,11 +13,11 @@ export default function LandingPage() {
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "@id": "https://telurasinmungkid.com/#organization",
+        "@id": "https://telurasinmagelang.vercel.app/#organization",
         "name": "Telur Asin & Telur Bebek Ambartawang",
         "image": "https://picsum.photos/seed/telurasin/1200/800",
         "description": "Supplier grosir dan eceran telur asin, telur bebek mentah, dan telur bebek pangon berkualitas langsung dari peternak di Mungkid, Magelang.",
-        "url": "https://telurasinmungkid.com",
+        "url": "https://telurasinmagelang.vercel.app",
         "telephone": "+6287820004135",
         "address": {
           "@type": "PostalAddress",

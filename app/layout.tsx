@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pusat Telur Asin & Bebek Berkualitas di Magelang',
     description: 'Pesan telur asin dan bebek langsung dari peternak lokal. Menerima pesanan hajatan, warung, reseler, dengan harga terjangkau.',
-    url: 'https://telurasinmungkid.com',
+    url: 'https://telurasinmagelang.vercel.app',
     siteName: 'Telur Asin & Bebek Ambartawang',
     locale: 'id_ID',
     type: 'website',
