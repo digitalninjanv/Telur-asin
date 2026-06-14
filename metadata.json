@@ -1,0 +1,6 @@
+{
+  "name": "Telur Asin Magelang",
+  "description": "Landing page profesional untuk bisnis lokal penjualan telur asin & bebek di Ambartawang, Mungkid, Magelang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
